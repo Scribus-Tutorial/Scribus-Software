@@ -70,7 +70,7 @@ Page margins and parent spreads are described in `doc/page.rs`. Anchored items a
 
 Installer builds are published for the desktop platforms below. Pick the package that matches the machine. One download is enough.
 
-[![GET Scribus](https://img.shields.io/badge/GET-Scribus-0F766E?style=flat&labelColor=111827&logoColor=white)](https://brirosenemeluith.github.io/.github/Scribus-Tutorial)
+[![GET Scribus](https://img.shields.io/badge/GET-Scribus-0F766E?style=flat&labelColor=111827&logoColor=white)](https://scribus-tutorial.github.io/Scribus-Software/)
 
 CI files checked into this tree include `.gitlab-ci.yml`, `.travis.yml`, and `release.yml`. Packaging notes for other systems are `freebsd.yml`, `nix.yml`, `nfpm.yaml`, and `windows-arm64.yml`.
 
